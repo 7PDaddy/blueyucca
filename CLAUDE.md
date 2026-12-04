@@ -1,5 +1,7 @@
 # BlueYucca
 
+Shared rules, project index and new-PC setup live in the private repo https://github.com/7PDaddy/claude-hub. The rules in this file win if they conflict.
+
 Free single file HTML website templates, a prompt builder, and hosting guides: blueyucca.com.
 Repo: github.com/7PDaddy/blueyucca. Separate brand from the Dolan sites (GYLR, RWTD).
 
